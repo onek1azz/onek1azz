@@ -15,7 +15,9 @@
 
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=AE53F7&width=435&lines=Computer+science+student)](https://git.io/typing-svg)
 
-:shipit: I'm a student and I study programming in various fields. 
+:shipit: Computer Science student exploring software engineering across diverse domains.
+
+:hammer_and_wrench: Expanding my tech stack and leveling up dev skills.
 
 </h3>
 <p align="center">
@@ -26,7 +28,7 @@
 
 ### 📊 Languages usage statistics
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=onek1azz&layout=compact&theme=radical)
+![Top Languages](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=onek1azz&layout=compact&theme=radical)
 
 ### :hourglass: Github Stats:
 
