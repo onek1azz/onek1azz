@@ -22,7 +22,7 @@
 </h3>
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=cpp,cs,go,postgres,py,docker,html,css,js" />
+    <img src="https://skillicons.dev/icons?i=cs,postgres,py,docker,html,css,js" />
   </a>
 </p>
 
